@@ -1,0 +1,6 @@
+{
+  "name": "LingoWorld AI",
+  "description": "AI-powered global language learning platform with a real-time Live Speaking Room, Voice Activity indicator, 150+ language support, pronunciation coaching, grammar studio, and vocabulary builder.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

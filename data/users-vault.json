@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "users": [
+    {
+      "id": "usr_90eaea5b-8c4f-42fb-9296-1c0d573ce391",
+      "name": "Maria Bibi",
+      "email": "maria.b200025@gmail.com",
+      "passwordHash": "652f8070ae52bafd7ee97574a0d048c0:e926ab0181e2f97bbc016a1c9814bd4f17161f7dd4808eb7e8bfd98903950bb29a78647dc09b35a240c9bf9cddc2f1620794a8b351930e9463802a13cffe97e1",
+      "recoveryCodeHash": "f56db19d3e94239f6781572f97577259:8177322f7a3c9e107d7f1ac9fc252880058a6bf74bd9b2ab361cda7f38a7553b05868ca08e3493bfae77436d74c6e7b62d66c2172f90236fbc324af784407ab2",
+      "nativeLangCode": "en",
+      "targetLangCode": "en",
+      "level": "Beginner",
+      "createdAt": "2026-12-13T17:49:44.009Z",
+      "updatedAt": "2026-12-13T17:50:33.911Z",
+      "vault": {
+        "activeProvider": "gemini",
+        "autoFallback": false,
+        "providers": {
+          "gemini": {
+            "encryptedApiKey": {
+              "iv": "MoM7WUhkvitrP0ml",
+              "tag": "RHGUZuIGxL4ZemYwBgdiuQ==",
+              "ciphertext": "ylPF3siCAjW521Z2ojiuo44fp5zhHSpvPpJTGg/MYBsProohnvFEmsz/A/UB4HuZ+rJzm/A="
+            },
+            "maskedKey": "••••••••••••erJQ",
+            "selectedModel": "gemini-4-hydrogen",
+            "baseUrl": "https://generativelanguage.googleapis.com",
+            "enabled": true,
+            "lastTestState": "untested",
+            "lastTestedAt": null,
+            "lastTestMessage": null,
+            "updatedAt": "2026-12-13T17:50:33.910Z"
+          }
+        }
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "tokenHash": "ea1a87923f3a2597455b6115b7e41b7f4375d77b9a147b4aeacaee42d760b4bb",
+      "userId": "usr_90eaea5b-8c4f-42fb-9296-1c0d573ce391",
+      "createdAt": "2026-12-13T17:49:44.257Z",
+      "expiresAt": 1798393784257
+    }
+  ]
+}
